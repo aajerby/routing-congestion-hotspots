@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+*.pem
+aws/.instance*
+runs/
+data/raw/
+data/processed/
+*.pt
+.DS_Store
+results/smoke/
+logs/*.itps
+logs/smoke.ok
+# Kept locally, not part of the submitted code repository
+aws/
+logs/
+results/
+report/
+RUNBOOK.md
